@@ -348,7 +348,7 @@ export const fetchComments = async (postId: string) => {
         databaseId: import.meta.env.VITE_APPWRITE_DATABASE_ID,
         collectionId: import.meta.env.VITE_APPWRITE_DATABASE_COMMENTS_TABLE,
         queries: [
-            Query.search("Postid", postId)
+            Query.equal("Postid", postId)
         ]
     });
 }

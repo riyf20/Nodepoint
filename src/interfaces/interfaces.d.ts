@@ -92,3 +92,8 @@ interface TrendingUsers {
     likes: number;
     link: string 
 }
+
+interface FeaturedPosts {
+    user: User,
+    posts: Post[],
+}
