@@ -5,6 +5,9 @@ import { format } from "date-fns";
 import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import CoverPhoto from "./CoverPhoto";
+import { HeartIcon } from "./ui/animatedIcons/heart-icon";
+import { MessageCircleIcon } from "./ui/animatedIcons/message-circle-icon";
+
 
 // Card view of posts used in the homepage
 function HomeCard({ post, delay, best }: HomeCardProps) {
@@ -86,14 +89,35 @@ function HomeCard({ post, delay, best }: HomeCardProps) {
 
       <p className="mt-2 mb-2 line-clamp-2 m-2">{post.Title}</p>
 
-      <div className="flex flex-row gap-2 font-extralight mt-auto m-3">
-        <img
-          src={profilePic ? profilePicLink : images.profile}
-          alt={`cover_pic`}
-          className="w-6 h-6 rounded-full object-cover"
-        />
+      <div className="">
 
-        {format(new Date(post.$createdAt), "MMM d, yyyy")}
+        <div className="flex flex-row mx-2 gap-1.5">
+          <img
+            src={profilePic ? profilePicLink : images.profile}
+            alt={`cover_pic`}
+            className="w-7 h-7 rounded-full object-cover"
+          />
+
+          <p className="font-extrabold">@{post.Userid}</p>
+        </div>
+
+        <div className="flex flex-row mx-2 mt-1 pb-2">
+
+          <p className="text-muted-foreground ml-1">
+            {format(new Date(post.$createdAt), "MMM d")}
+          </p>
+          
+          <p className="flex flex-row gap-1 ml-auto border px-3 rounded-2xl border-muted-foreground"> 
+            <HeartIcon size={16} className="text-red-500 "/>
+            {post.Likes} 
+          </p>
+          
+          <p className="flex flex-row gap-1 mx-auto border px-3 rounded-2xl border-muted-foreground">
+            <MessageCircleIcon size={16} className="text-[#27B1FC] "/>
+            {post.Comments.length}
+          </p>
+        </div>
+       
       </div>
     </motion.div>
   );

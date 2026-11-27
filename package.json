@@ -1,7 +1,7 @@
 {
   "name": "nodepoint",
   "private": true,
-  "version": "Beta.V6",
+  "version": "1.0.1",
   "type": "module",
   "scripts": {
     "dev": "vite",

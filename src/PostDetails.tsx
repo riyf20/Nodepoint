@@ -562,7 +562,7 @@ function PostDetails() {
                             <img
                               src={link}
                               alt={`cover_pic`}
-                              className="relative z-10 w-full h-full object-contain rounded-2xl"
+                              className="relative z-10 w-full h-full rounded-2xl"
                             />
                           </motion.div>
                         </CarouselItem>

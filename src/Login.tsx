@@ -12,6 +12,7 @@ import { account } from "./lib/appwrite";
 import { EyeIcon } from "./components/ui/animatedIcons/eye-icon";
 import { EyeOffIcon } from "./components/ui/animatedIcons/eye-off-icon";
 import { InputGroup, InputGroupAddon, InputGroupInput } from "./components/ui/input-group";
+import pkg from '../package.json';
 
 function Login() {
   
@@ -480,6 +481,10 @@ function Login() {
                 </div>
               </div>
             </TabsContent>
+            
+              <p className="text-muted-foreground text-xs text-center mt-6">
+                Riyan Fardin · NodePoint v{pkg.version} · © {new Date().getFullYear()}
+              </p>          
           </Tabs>
         </div>
       </div>

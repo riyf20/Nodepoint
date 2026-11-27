@@ -176,7 +176,7 @@ function Home() {
                   : "none",
               }}
             >
-              <div className="w-full bg-linear-to-t from-black/80 via-black/40 to-transparent p-6">
+              <div className="w-full bg-linear-to-t from-black/95 via-black/85 to-transparent p-6 pt-40">
                 <p className="text-sm text-[#27B1FC] font-semibold mb-1">
                   Featured Post
                 </p>
@@ -187,7 +187,7 @@ function Home() {
                   {heroPost.Body?.slice(0, 140)}...
                 </p>
 
-                <div className="flex items-center gap-4 mt-3 text-xs text-gray-400">
+                <div className="flex items-center gap-4 mt-3 text-xs text-gray-300">
                   <span>{heroPost.Views} views</span>
                   <span>{heroPost.Likes ?? 0} likes</span>
                   <span>{heroPost.Saves ?? 0} saves</span>
@@ -227,12 +227,11 @@ function Home() {
                 </Card>
               ))
               :
-                posts.map((item:Post, index:number) => (
-                
-
-                  item.Userid === 'riyf20' && index <=3  &&
-                  <HomeCard key={item.$id} post={item} delay={index * 0.1} />
-
+                posts
+                  .filter((item:Post) => item.Userid === 'riyf20')
+                  .slice(0,4)
+                  .map((item:Post, index:number) => (
+                    <HomeCard key={item.$id} post={item} delay={index * 0.1} />
                 ))
             }
 
@@ -312,7 +311,6 @@ function Home() {
           ))}
         </div>
       </div>
-
     </div>
   )
 }
