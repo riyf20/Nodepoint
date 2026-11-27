@@ -239,8 +239,8 @@ function CommentCard({ comment, delay, onDelete }: CommentCardProps) {
                 </div>
               </div>
 
-              {/* Comment ctions */}
-              <div className="flex-1/6 flex flex-col items-center border">
+              {/* Comment actions */}
+              <div className="flex-1/6 flex flex-col items-center">
                 <div className="flex justify-center">
                   <p className="font-bold text-md text-[#27B1FC]">
                     Comment Actions

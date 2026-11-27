@@ -69,7 +69,7 @@ function HomeCard({ post, delay, best }: HomeCardProps) {
         delay,
       }}
       onClick={transferPost}
-      className={`flex w-58 flex-col cursor-pointer bg-[#1E1E20] transition-all duration-300 transform hover:-translate-y-0.5 hover:scale-[1.03] shadow-xl rounded-2xl border-0 ${bestColor} overflow-hidden`}
+      className={`flex w-60 flex-col cursor-pointer bg-[#1E1E20] transition-all duration-300 transform hover:-translate-y-0.5 hover:scale-[1.03] shadow-xl rounded-2xl border-0 ${bestColor} overflow-hidden`}
     >
       {hasImages ? (
         <img

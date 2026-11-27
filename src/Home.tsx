@@ -205,7 +205,7 @@ function Home() {
 
         <div>
           <p className='text-[#27B1FC] font-bold text-[24px]' >Recent Posts</p>
-          <div className='flex gap-4 mt-2 mb-8 border transition-all duration-250 transform hover:border-[#27B1FC]/60 border-[#27B1FC]/20 rounded-2xl shadow-2xl p-5 bg-[#171718]'>
+          <div className='flex gap-4 mt-2 mb-8 border transition-all duration-250 transform hover:border-[#27B1FC]/60 border-[#27B1FC]/20 rounded-2xl shadow-2xl p-5 bg-[#171718] flex-wrap'>
             {skeleton ?
               
               Array.from({ length: 4 }).map((_, index) => (
@@ -229,7 +229,8 @@ function Home() {
               :
                 posts.map((item:Post, index:number) => (
                 
-                  item.Userid === 'riyf20' &&
+
+                  item.Userid === 'riyf20' && index <=3  &&
                   <HomeCard key={item.$id} post={item} delay={index * 0.1} />
 
                 ))
@@ -242,7 +243,7 @@ function Home() {
 
         <div className='mt-6'>
           <p className='text-[#27B1FC] font-bold text-[24px]' >All Posts</p>
-          <div className='flex gap-4 mt-2 border transition-all duration-250 transform hover:border-[#27B1FC]/60 border-[#27B1FC]/20 rounded-2xl shadow-2xl p-5 bg-[#171718]'>
+          <div className='flex gap-4 mt-2 border transition-all duration-250 transform hover:border-[#27B1FC]/60 border-[#27B1FC]/20 rounded-2xl shadow-2xl p-5 bg-[#171718] flex-wrap'>
             {skeleton ?
               
               Array.from({ length: 4 }).map((_, index) => (

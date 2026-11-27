@@ -458,7 +458,7 @@ function PostCard({ post, delay, onDelete, onFeatureChange, totalFeatured }: Pos
               </div>
 
               {/* Main post actions */}
-              <div className="flex-1/4 flex flex-col items-center border">
+              <div className="flex-1/4 flex flex-col items-center">
                 <div className="flex justify-center">
                   <p className="font-bold text-md text-[#27B1FC]">
                     Post Actions

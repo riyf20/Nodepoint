@@ -8,6 +8,7 @@ import { useNavigate } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { getLivePicture } from '@/services/appwriteServices'
 import { Button } from './ui/button'
+import { images } from '@/constants/images'
 
 
 function FeaturedPosts({user, posts}:FeaturedPosts) {
@@ -98,7 +99,7 @@ function FeaturedPosts({user, posts}:FeaturedPosts) {
                                 style={{
                                     backgroundImage: item.Pictures?.[0]
                                     ? `url(${getLivePicture(item.Pictures[0])})`
-                                    : "none",
+                                    : `url(${images.nodepoint})`
                                 }}
                                 >
                                 <div className="w-full bg-linear-to-t from-black/90 via-black/60 to-transparent p-6 ">
